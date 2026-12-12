@@ -25,36 +25,16 @@
   "text_line_height": 1.18,
   "line_spacing": 42,
   "text_bg": "none",
-  "output_dir": "../output",
+  "output_dir": "../output-neutral",
   "format": "png",
   "screenshots": [
     {
-      "file": "1.png",
-      "text": "Enable/Disable Ads\nTurn off system app ads"
-    },
-    {
-      "file": "2.png",
-      "text": "Manage Utilities\nTurn off utility app ads"
-    },
-    {
-      "file": "3.png",
-      "text": "Step-by-Step Guides\nTurn off carousel ads"
-    },
-    {
-      "file": "4.png",
-      "text": "1-Tap Direct Jump\nOpen settings instantly"
-    },
-    {
-      "file": "5.png",
-      "text": "Simple Card UI\nClean & awesome design"
+      "file": "7.png",
+      "text": "Multi-Language\nSupports 10+ languages"
     },
     {
       "file": "6.png",
-      "text": "Reversible Controls\nRestore defaults easily"
-    },
-    {
-      "file": "7.png",
-      "text": "Multi-Language\nSupports 10+ languages"
+      "text": "App Preferences\nLanguage & appearance"
     },
     {
       "file": "8.png",

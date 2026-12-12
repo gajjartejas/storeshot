@@ -1,0 +1,72 @@
+{
+  "out_width": 1080,
+  "out_height": 1920,
+  "bg_color_1": "#212126",
+  "bg_color_2": "#09090B",
+  "bg_orientation": "vertical",
+  "pad_top": 410,
+  "pad_bottom": -80,
+  "pad_left": 75,
+  "pad_right": 75,
+  "screenshot_border_radius": 36,
+  "screenshot_border_width": 2,
+  "screenshot_border_color": "#FFFFFF25",
+  "shadow_color": "#000000B0",
+  "shadow_blur": 20,
+  "shadow_offset_x": 0,
+  "shadow_offset_y": 12,
+  "text_position": "top",
+  "font": "rounded",
+  "font_weight": "bold",
+  "text_color": "#FFFFFF",
+  "text_size": 0.038,
+  "text_margin_top": 80,
+  "text_padding": 35,
+  "text_line_height": 1.18,
+  "line_spacing": 42,
+  "text_bg": "none",
+  "output_dir": "../output-v3",
+  "format": "png",
+  "screenshots": [
+    {
+      "file": "01_dashboard_grid.png",
+      "text": "Clean Grid View\nBrowse all app guides"
+    },
+    {
+      "file": "02_dashboard_list.png",
+      "text": "Compact List View\nQuickly scan system apps"
+    },
+    {
+      "file": "03_dashboard_scrolled.png",
+      "text": "Organized Categories\n20+ supported system guides"
+    },
+    {
+      "file": "04_guide_detail_1.png",
+      "text": "1-Tap Direct Jump\nOpen settings instantly"
+    },
+    {
+      "file": "05_guide_detail_2.png",
+      "text": "Step-by-Step Guides\nTurn off lockscreen ads"
+    },
+    {
+      "file": "06_more_tab.png",
+      "text": "Simple Navigation\nEverything in one place"
+    },
+    {
+      "file": "07_settings.png",
+      "text": "App Preferences\nLanguage & appearance"
+    },
+    {
+      "file": "08_app_language.png",
+      "text": "Multi-Language\nSupports 31 languages"
+    },
+    {
+      "file": "09_appearance.png",
+      "text": "Custom Themes\nDark, light & colors"
+    },
+    {
+      "file": "10_about.png",
+      "text": "About the App\nOpen-source & independent"
+    }
+  ]
+}

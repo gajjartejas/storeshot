@@ -203,10 +203,12 @@ def process_single_image(
             offset_y=config.shadow_offset_y
         )
         if shadow_img is not None:
-            canvas.paste(
+            dx = screenshot_x + rel_x
+            dy = screenshot_y + rel_y
+            canvas.alpha_composite(
                 shadow_img,
-                (screenshot_x + rel_x, screenshot_y + rel_y),
-                mask=shadow_img
+                dest=(max(0, dx), max(0, dy)),
+                source=(max(0, -dx), max(0, -dy))
             )
             ops_desc = (
                 f"shadow(blur={config.shadow_blur}, "
@@ -214,7 +216,11 @@ def process_single_image(
             )
             operations_applied.append(ops_desc)
 
-    canvas.paste(scaled_img, (screenshot_x, screenshot_y), mask=scaled_img)
+    canvas.alpha_composite(
+        scaled_img,
+        dest=(max(0, screenshot_x), max(0, screenshot_y)),
+        source=(max(0, -screenshot_x), max(0, -screenshot_y))
+    )
 
     stroke_color = parse_color(config.screenshot_border_color)
     if config.screenshot_border_width > 0 and stroke_color[3] > 0:
@@ -313,7 +319,7 @@ def process_single_image(
         final_output.paste(canvas, mask=canvas.split()[3])
         save_kwargs: Dict[str, Any] = {"format": "JPEG", "quality": config.quality}
     else:
-        final_output = canvas
+        final_output = canvas.convert("RGB")
         save_kwargs = {"format": "PNG"}
 
     if config.dpi:
